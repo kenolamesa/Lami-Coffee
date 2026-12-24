@@ -5,106 +5,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lami Coffee</title>
+
+    <title>Lami Coffee | The Home of Ethiopian Coffee</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Lami Coffee</h1>
-        <p>Pure Ethiopian coffee with culture, history, and natural flavor.</p>
-    </header>
+    <!-- NAVIGATION -->
+    <nav class="site-nav">
+        <a href="index.html" class="logo">LAMI<span> COFFEE.</span></a>
 
-    <nav>
         <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="coffee.html">Coffee Selection</a></li>
-            <li><a href="contact.html">Contact and Order</a></li>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="pages/coffee.html">Our Coffee</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <main>
+    <!-- HERO SECTION -->
+    <header class="hero">
 
-        <section>
-            <h2>Welcome to Lami Coffee</h2>
+        <div class="hero-content">
+            <p class="eyebrow">THE ORIGIN OF SOMETHING EXTRAORDINARY</p>
+
+            <h1>From the birthplace of coffee, <span>to your cup.</span></h1>
+
+            <p class="hero-description">
+                Discover the rich heritage, unique flavors, and timeless
+                traditions of authentic Ethiopian coffee.
+            </p>
+
+            <a href="pages/coffee.html" class="primary-button">
+                EXPLORE OUR COFFEE
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/buna.jpg"
+                 alt="Ethiopian coffee farmer holding fresh coffee cherries">
+        </div>
+
+    </header>
+
+    <!-- BRAND INTRODUCTION -->
+    <main class="home-main">
+
+        <section class="intro-section">
+
+            <p class="eyebrow">MORE THAN JUST COFFEE</p>
+
+            <h2>A heritage brewed for generations.</h2>
 
             <p>
-                Lami Coffee is a website for people who love pure Ethiopian coffee.
-                Visitors can learn about Ethiopian coffee history, discover coffee
-                from famous Ethiopian regions, and contact us to order natural
-                Ethiopian coffee.
+                In Ethiopia, coffee is more than a drink. It is a symbol
+                of friendship, hospitality, and connection. From the
+                first roasting of the beans to the final cup, every
+                moment carries a story.
             </p>
 
             <p>
-                Our goal is to connect coffee lovers with real Ethiopian coffee
-                while sharing the culture, ceremony, and story behind every cup.
+                At Lami Coffee, we celebrate this heritage and share
+                the authentic taste of Ethiopian coffee with the world.
             </p>
 
-            <figure>
+        </section>
+
+        <!-- BRAND HIGHLIGHTS -->
+        <section class="highlights-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">THE LAMI EXPERIENCE</p>
+                <h2>Discover what makes us special.</h2>
+            </div>
+
+            <div class="highlight-grid">
+
+                <article class="highlight-card">
+                    <span class="highlight-number">01</span>
+                    <h3>Authentic Origins</h3>
+                    <p>
+                        Explore coffee from Ethiopia's famous
+                        growing regions, each with its own character.
+                    </p>
+                </article>
+
+                <article class="highlight-card">
+                    <span class="highlight-number">02</span>
+                    <h3>Rich Heritage</h3>
+                    <p>
+                        Experience the culture and traditions
+                        behind Ethiopia's historic coffee ceremony.
+                    </p>
+                </article>
+
+                <article class="highlight-card">
+                    <span class="highlight-number">03</span>
+                    <h3>Natural Flavors</h3>
+                    <p>
+                        Discover distinctive coffee profiles,
+                        from floral and fruity to bold and smooth.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ETHIOPIAN COFFEE STORY -->
+        <section class="story-section">
+
+            <div class="story-image">
                 <img src="images/buna.jpg"
-                     alt="Ethiopian coffee farmer holding fresh coffee cherries"
-                     width="400">
+                     alt="Ethiopian coffee cherries representing the coffee heritage">
+            </div>
 
-                <figcaption>
-                    Ethiopian coffee farmer holding fresh coffee cherries
-                </figcaption>
-            </figure>
+            <div class="story-content">
+                <p class="eyebrow">ROOTED IN ETHIOPIA</p>
+
+                <h2>Every cup tells an Ethiopian story.</h2>
+
+                <p>
+                    Ethiopia is widely celebrated as the birthplace
+                    of coffee. Its coffee culture has been passed
+                    down through generations and remains an important
+                    part of everyday life.
+                </p>
+
+                <p>
+                    Buna brings people together, creating moments
+                    of conversation, respect, and community.
+                </p>
+
+                <a href="pages/coffee.html" class="text-link">
+                    DISCOVER OUR COFFEE →
+                </a>
+            </div>
+
         </section>
 
-        <section>
-            <h2>What is Buna?</h2>
+        <!-- FINAL CALL TO ACTION -->
+        <section class="cta-section">
+
+            <p class="eyebrow">YOUR COFFEE JOURNEY STARTS HERE</p>
+
+            <h2>Experience the taste of Ethiopia.</h2>
 
             <p>
-                Buna is the Amharic word for coffee. In Ethiopia, coffee is more
-                than a drink. It is a way of welcoming guests, bringing families
-                together, and sharing time with friends and neighbors.
+                Discover our coffee selection and find the
+                flavor that speaks to you.
             </p>
 
-            <p>
-                Ethiopia is known as the birthplace of coffee. Many people believe
-                coffee was first discovered in the Kaffa area, where coffee plants
-                grew naturally.
-            </p>
-        </section>
+            <a href="pages/coffee.html" class="primary-button">
+                EXPLORE COFFEE
+            </a>
 
-        <section>
-            <h2>Why People Love Ethiopian Coffee</h2>
-
-            <ul>
-                <li>It has a rich and natural flavor.</li>
-                <li>It comes from different Ethiopian coffee-growing regions.</li>
-                <li>It is connected to Ethiopian culture and hospitality.</li>
-                <li>It is often served during the traditional coffee ceremony.</li>
-                <li>It can have fruity, floral, sweet, or strong flavors.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Our Purpose</h2>
-
-            <p>
-                The goal of Lami Coffee is to help people find pure Ethiopian
-                coffee while learning the story behind every cup.
-            </p>
         </section>
 
     </main>
 
-    <footer>
+    <!-- FOOTER -->
+    <footer class="site-footer">
 
-        <h3>Contact Us</h3>
+        <h2>LAMI COFFEE.</h2>
+
+        <p>Rooted in Ethiopia. Shared with the world.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="pages/coffee.html">Our Coffee</a>
+            <a href="pages/contact.html">Contact</a>
+        </div>
 
         <p>
-            Phone:
             <a href="tel:+251919000000">+251 91900000000</a>
-        </p>
-
-        <p>
-            Email:
+            |
             <a href="mailto:info@lamicoffee.com">info@lamicoffee.com</a>
         </p>
 
-        <p>&copy; 2026 Keno | Lami Coffee</p>
+        <p>&copy; 2026 Keno | Lami Coffee. All rights reserved.</p>
 
     </footer>
 
