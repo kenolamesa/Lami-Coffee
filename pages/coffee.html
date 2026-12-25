@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lami Coffee | Shop Our Coffee</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="site-nav">
+        <a href="../index.html" class="logo">LAMI<span> COFFEE</span></a>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a class="active" href="coffee.html">Our Coffee</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="highlights-section">
+            <div class="section-heading">
+                <p class="eyebrow">LAMI COFFEE SHOP</p>
+                <h1>Shop our coffee</h1>
+                <p>Choose a bag and press Order Now to fill in your order.</p>
+            </div>
+
+            <div class="highlight-grid product-grid">
+            <article class="highlight-card product-card">
+                <img src="../images/yirgacheffe.jpg" alt="Yirgacheffe coffee">
+                <h3>Yirgacheffe</h3>
+                <p>Floral and citrusy with a light body.</p>
+                <ul>
+                    <li>Region: Gedeo</li>
+                    <li>Roast: Light</li>
+                    <li>Bag: 250 g</li>
+                </ul>
+                <p class="price">450 ETB</p>
+                <a class="primary-button" href="#order">ORDER NOW</a>
+            </article>
+            <article class="highlight-card product-card">
+                <img src="../images/sidama.jpg" alt="Sidama coffee">
+                <h3>Sidama</h3>
+                <p>Fruity and sweet with a smooth finish.</p>
+                <ul>
+                    <li>Region: Sidama</li>
+                    <li>Roast: Medium</li>
+                    <li>Bag: 250 g</li>
+                </ul>
+                <p class="price">420 ETB</p>
+                <a class="primary-button" href="#order">ORDER NOW</a>
+            </article>
+            <article class="highlight-card product-card">
+                <img src="../images/harrar.jpg" alt="Harrar coffee">
+                <h3>Harrar</h3>
+                <p>Bold and winey with berry notes.</p>
+                <ul>
+                    <li>Region: East Hararghe</li>
+                    <li>Roast: Medium-dark</li>
+                    <li>Bag: 250 g</li>
+                </ul>
+                <p class="price">480 ETB</p>
+                <a class="primary-button" href="#order">ORDER NOW</a>
+            </article>
+            <article class="highlight-card product-card">
+                <img src="../images/limu.jpg" alt="Limu coffee">
+                <h3>Limu</h3>
+                <p>Balanced, with gentle spice and citrus.</p>
+                <ul>
+                    <li>Region: Jimma zone</li>
+                    <li>Roast: Medium</li>
+                    <li>Bag: 250 g</li>
+                </ul>
+                <p class="price">400 ETB</p>
+                <a class="primary-button" href="#order">ORDER NOW</a>
+            </article>
+            </div>
+        </section>
+
+        <section class="cta-section" id="order">
+            <h2>Build your order</h2>
+            <p>Pick your coffee and we will get it ready.</p>
+
+            <form class="order-form" action="mailto:info@lamicoffee.com" method="post" enctype="text/plain">
+                <label>Your name <input type="text" name="name" required></label>
+                <label>Phone <input type="tel" name="phone" required></label>
+                <label>Coffee <select name="coffee">
+                    <option>Yirgacheffe</option>
+                    <option>Sidama</option>
+                    <option>Harrar</option>
+                    <option>Limu</option>
+                </select></label>
+                <label>Bags <input type="number" name="bags" min="1" value="1" required></label>
+                <label>Grind <select name="grind">
+                    <option>Whole beans</option>
+                    <option>Ground for jebena</option>
+                    <option>Ground for filter</option>
+                </select></label>
+                <label>Delivery address <input type="text" name="address" required></label>
+                <button type="submit" class="primary-button">PLACE ORDER</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <h2>LAMI COFFEE.</h2>
+
+        <p>Rooted in Ethiopia. Shared with the world.</p>
+
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="coffee.html">Our Coffee</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p>
+            <a href="tel:+251919000000">+251 919 000 000</a>
+            |
+            <a href="mailto:info@lamicoffee.com">info@lamicoffee.com</a>
+        </p>
+
+        <p>&copy; 2026 Keno | Lami Coffee. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
